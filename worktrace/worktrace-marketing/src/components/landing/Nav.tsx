@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Button } from "@/components/ui/button";
+import { Button, ButtonLink } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Logo } from "./Logo";
@@ -51,12 +51,12 @@ export default function Nav() {
         </div>
 
         <div className="hidden md:flex items-center gap-2">
-          <Button variant="ghost" size="sm">
+          <ButtonLink href="/login" variant="ghost" size="sm">
             Sign in
-          </Button>
-          <Button variant="hero" size="sm">
+          </ButtonLink>
+          <ButtonLink href="/register" variant="hero" size="sm">
             Start free trial
-          </Button>
+          </ButtonLink>
         </div>
 
         <button
@@ -81,12 +81,12 @@ export default function Nav() {
             </a>
           ))}
           <div className="pt-2 flex gap-2">
-            <Button variant="ghost" size="sm" className="flex-1">
+            <ButtonLink href="/login" variant="ghost" size="sm" className="flex-1">
               Sign in
-            </Button>
-            <Button variant="hero" size="sm" className="flex-1">
+            </ButtonLink>
+            <ButtonLink href="/register" variant="hero" size="sm" className="flex-1">
               Start trial
-            </Button>
+            </ButtonLink>
           </div>
         </div>
       )}

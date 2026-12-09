@@ -59,4 +59,7 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
 );
 Button.displayName = "Button";
 
+export function ButtonLink({ href, className, variant = "default", size = "default", children }: { href: string; className?: string; variant?: ButtonVariant; size?: ButtonSize; children: React.ReactNode }) {
+  return <a href={href} className={cn("inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring", variantClasses[variant], sizeClasses[size], className)}>{children}</a>;
+}
 export { Button };

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
+import { Button, ButtonLink } from "@/components/ui/button";
 import { ArrowRight, PlayCircle, ShieldCheck } from "lucide-react";
 
 export function Hero() {
@@ -41,10 +41,10 @@ export function Hero() {
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row items-center gap-3">
-            <Button variant="hero" size="xl" className="gap-2">
+            <ButtonLink href="/register" variant="hero" size="xl" className="gap-2">
               Start 14-day free trial
               <ArrowRight className="h-4 w-4" />
-            </Button>
+            </ButtonLink>
             <Button variant="subtle" size="xl" className="gap-2">
               <PlayCircle className="h-5 w-5" />
               Watch demo

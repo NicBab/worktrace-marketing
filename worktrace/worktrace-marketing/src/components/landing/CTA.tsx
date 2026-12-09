@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { Button, ButtonLink } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 
 export function CTA() {
@@ -17,10 +17,10 @@ export function CTA() {
             by the end of the week.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
-            <Button variant="hero" size="xl" className="gap-2">
+            <ButtonLink href="/register" variant="hero" size="xl" className="gap-2">
               Start free trial
               <ArrowRight className="h-4 w-4" />
-            </Button>
+            </ButtonLink>
             <Button variant="subtle" size="xl">
               Book a demo
             </Button>

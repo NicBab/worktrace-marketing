@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { Button, ButtonLink } from "@/components/ui/button";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -105,9 +105,11 @@ export function Pricing() {
                 ))}
               </ul>
 
-              <Button variant={t.variant} className="mt-8 w-full">
+              {t.cta === "Contact sales" ? <Button variant={t.variant} className="mt-8 w-full">
                 {t.cta}
-              </Button>
+              </Button> : <ButtonLink href="/register" variant={t.variant} className="mt-8 w-full">
+                {t.cta}
+              </ButtonLink>}
             </div>
           ))}
         </div>

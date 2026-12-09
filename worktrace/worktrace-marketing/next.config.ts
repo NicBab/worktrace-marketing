@@ -1,3 +1,9 @@
 import type { NextConfig } from "next";
-const config: NextConfig = {};
-export default config;
+
+const nextConfig: NextConfig = {
+  turbopack: {
+    root: process.cwd(),
+  },
+};
+
+export default nextConfig;
