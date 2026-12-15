@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 export default function LoginPage() {
   const clientUrl =
     process.env.NEXT_PUBLIC_CLIENT_URL ||
+    process.env.NEXT_PUBLIC_APP_URL ||
     "http://localhost:3001";
 
   redirect(`${clientUrl.replace(/\/$/, "")}/login`);
